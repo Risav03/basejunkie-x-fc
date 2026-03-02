@@ -1,0 +1,26 @@
+{
+  "accountTweets": [
+    {
+      "handle": "VitalikButerin",
+      "error": "Request failed with code 402"
+    },
+    {
+      "handle": "caborenblk",
+      "error": "Request failed with code 402"
+    },
+    {
+      "handle": "elaborEnBlk",
+      "error": "Request failed with code 402"
+    },
+    {
+      "handle": "jessepollak",
+      "error": "Request failed with code 402"
+    },
+    {
+      "handle": "aaborEnBlk",
+      "error": "Request failed with code 402"
+    }
+  ],
+  "searchTweets": [],
+  "fetchedAt": "2026-03-01T16:36:51.976Z"
+}

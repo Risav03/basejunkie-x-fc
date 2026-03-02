@@ -1,0 +1,133 @@
+{
+  "summary": {
+    "topTweets": [],
+    "topCasts": [
+      {
+        "keyword": "crypto",
+        "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade",
+        "sourceType": "farcaster-search"
+      },
+      {
+        "keyword": "AI",
+        "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade",
+        "sourceType": "farcaster-search"
+      },
+      {
+        "keyword": "artificial intelligence",
+        "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade",
+        "sourceType": "farcaster-search"
+      },
+      {
+        "keyword": "DeFi",
+        "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade",
+        "sourceType": "farcaster-search"
+      },
+      {
+        "keyword": "ethereum",
+        "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade",
+        "sourceType": "farcaster-search"
+      }
+    ],
+    "trendingCoins": [
+      {
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "marketCapRank": 1,
+        "priceChange24h": 3.162195145034661,
+        "priceBtc": 1,
+        "score": 0,
+        "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400",
+        "large": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
+      },
+      {
+        "name": "Pudgy Penguins",
+        "symbol": "PENGU",
+        "marketCapRank": 109,
+        "priceChange24h": 6.370941483321076,
+        "priceBtc": 1.0287309290342235e-7,
+        "score": 1,
+        "thumb": "https://coin-images.coingecko.com/coins/images/52622/standard/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+        "large": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110"
+      },
+      {
+        "name": "Grass",
+        "symbol": "GRASS",
+        "marketCapRank": 229,
+        "priceChange24h": 34.63956779961503,
+        "priceBtc": 0.000004008743097813823,
+        "score": 2,
+        "thumb": "https://coin-images.coingecko.com/coins/images/40094/standard/Grass.jpg?1725697048",
+        "large": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048"
+      },
+      {
+        "name": "Venice Token",
+        "symbol": "VVV",
+        "marketCapRank": 145,
+        "priceChange24h": 16.641767829924625,
+        "priceBtc": 0.00008940797694025353,
+        "score": 3,
+        "thumb": "https://coin-images.coingecko.com/coins/images/54023/standard/VVV_Token_Transparent.png?1741856877",
+        "large": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877"
+      },
+      {
+        "name": "PAX Gold",
+        "symbol": "PAXG",
+        "marketCapRank": 38,
+        "priceChange24h": -0.3060556337741136,
+        "priceBtc": 0.08051297964384752,
+        "score": 4,
+        "thumb": "https://coin-images.coingecko.com/coins/images/9519/standard/paxgold.png?1696509604",
+        "large": "https://coin-images.coingecko.com/coins/images/9519/large/paxgold.png?1696509604"
+      },
+      {
+        "name": "Hyperliquid",
+        "symbol": "HYPE",
+        "marketCapRank": 16,
+        "priceChange24h": 11.173579047499233,
+        "priceBtc": 0.000469627433984241,
+        "score": 5,
+        "thumb": "https://coin-images.coingecko.com/coins/images/50882/standard/hyperliquid.jpg?1729431300",
+        "large": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300"
+      },
+      {
+        "name": "NEAR Protocol",
+        "symbol": "NEAR",
+        "marketCapRank": 53,
+        "priceChange24h": 8.1616166313741,
+        "priceBtc": 0.000017277477241168145,
+        "score": 6,
+        "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367",
+        "large": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367"
+      }
+    ],
+    "topNews": [
+      {
+        "title": "Bitcoin Market Data",
+        "description": "BTC: $67,028 | 24h: 3.15% | 7d: -0.94% | MCap: $1339.5B",
+        "source": "CoinGecko",
+        "publishedAt": "2026-03-01T16:36:58.741Z"
+      }
+    ],
+    "marketOverview": {
+      "totalMarketCap": 2387978498850.879,
+      "totalVolume24h": 106804688425.73763,
+      "marketCapChangePercentage24h": 2.913997607099015,
+      "btcDominance": 56.12799438712551,
+      "ethDominance": 10.134786377310586,
+      "activeCryptocurrencies": 18664
+    },
+    "narratives": [],
+    "generatedAt": "2026-03-01T16:36:59.235Z"
+  },
+  "topPick": {
+    "type": "news",
+    "text": "Bitcoin Market Data — BTC: $67,028 | 24h: 3.15% | 7d: -0.94% | MCap: $1339.5B",
+    "source": "CoinGecko",
+    "sourceType": "news",
+    "sourceUrl": null,
+    "imageUrl": null,
+    "engagement": 0,
+    "score": 100
+  },
+  "image": null
+}

@@ -1,0 +1,40 @@
+{
+  "monitoredAccounts": {
+    "twitter": [
+      "VitalikButerin",
+      "caborenblk",
+      "elaborEnBlk",
+      "jessepollak",
+      "aaborEnBlk"
+    ],
+    "farcaster": [
+      { "fid": 3, "username": "dwr.eth" },
+      { "fid": 99, "username": "jessepollak" },
+      { "fid": 2, "username": "v" }
+    ]
+  },
+  "keywords": [
+    "crypto",
+    "AI",
+    "artificial intelligence",
+    "DeFi",
+    "ethereum",
+    "bitcoin",
+    "solana",
+    "base",
+    "onchain",
+    "web3",
+    "LLM",
+    "machine learning",
+    "NFT",
+    "layer 2",
+    "rollup",
+    "token launch",
+    "airdrop"
+  ],
+  "postStyle": "You are BaseJunkie — a sharp, opinionated crypto-native voice. Write concise, insightful posts about trending crypto and AI developments. Use a casual but knowledgeable tone. Include relevant data points when available. No hashtag spam. Keep tweets under 280 characters. For Farcaster, you can go slightly longer (up to 1024 chars) and be more detailed. Occasionally use crypto/CT lingo naturally. Never shill — focus on analysis and genuine insight.",
+  "postFrequencyHours": 2,
+  "maxTweetsPerAccount": 10,
+  "maxCastsPerAccount": 10,
+  "maxNewsItems": 15
+}

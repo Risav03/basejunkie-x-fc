@@ -1,0 +1,54 @@
+{
+  "accountCasts": [
+    {
+      "username": "dwr.eth",
+      "fid": 3,
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "username": "jessepollak",
+      "fid": 99,
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "username": "v",
+      "fid": 2,
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    }
+  ],
+  "searchCasts": [
+    {
+      "keyword": "crypto",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "AI",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "artificial intelligence",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "DeFi",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "ethereum",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "bitcoin",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "solana",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    },
+    {
+      "keyword": "base",
+      "error": "Upgrade to a paid plan to access this feature. See which APIs are free at https://dev.neynar.com/pricing. Visit https://neynar.com/#pricing to upgrade"
+    }
+  ],
+  "fetchedAt": "2026-03-01T16:36:54.222Z"
+}

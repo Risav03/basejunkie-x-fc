@@ -1,0 +1,171 @@
+{
+  "trending": [
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "marketCapRank": 1,
+      "priceChange24h": 3.162195145034661,
+      "priceBtc": 1,
+      "score": 0,
+      "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400",
+      "large": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400"
+    },
+    {
+      "name": "Pudgy Penguins",
+      "symbol": "PENGU",
+      "marketCapRank": 109,
+      "priceChange24h": 6.370941483321076,
+      "priceBtc": 1.0287309290342235e-7,
+      "score": 1,
+      "thumb": "https://coin-images.coingecko.com/coins/images/52622/standard/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
+      "large": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110"
+    },
+    {
+      "name": "Grass",
+      "symbol": "GRASS",
+      "marketCapRank": 229,
+      "priceChange24h": 34.63956779961503,
+      "priceBtc": 0.000004008743097813823,
+      "score": 2,
+      "thumb": "https://coin-images.coingecko.com/coins/images/40094/standard/Grass.jpg?1725697048",
+      "large": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048"
+    },
+    {
+      "name": "Venice Token",
+      "symbol": "VVV",
+      "marketCapRank": 145,
+      "priceChange24h": 16.641767829924625,
+      "priceBtc": 0.00008940797694025353,
+      "score": 3,
+      "thumb": "https://coin-images.coingecko.com/coins/images/54023/standard/VVV_Token_Transparent.png?1741856877",
+      "large": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877"
+    },
+    {
+      "name": "PAX Gold",
+      "symbol": "PAXG",
+      "marketCapRank": 38,
+      "priceChange24h": -0.3060556337741136,
+      "priceBtc": 0.08051297964384752,
+      "score": 4,
+      "thumb": "https://coin-images.coingecko.com/coins/images/9519/standard/paxgold.png?1696509604",
+      "large": "https://coin-images.coingecko.com/coins/images/9519/large/paxgold.png?1696509604"
+    },
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "marketCapRank": 16,
+      "priceChange24h": 11.173579047499233,
+      "priceBtc": 0.000469627433984241,
+      "score": 5,
+      "thumb": "https://coin-images.coingecko.com/coins/images/50882/standard/hyperliquid.jpg?1729431300",
+      "large": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300"
+    },
+    {
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "marketCapRank": 53,
+      "priceChange24h": 8.1616166313741,
+      "priceBtc": 0.000017277477241168145,
+      "score": 6,
+      "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367",
+      "large": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367"
+    },
+    {
+      "name": "Sui",
+      "symbol": "SUI",
+      "marketCapRank": 30,
+      "priceChange24h": 6.890275338086255,
+      "priceBtc": 0.000013661550838914241,
+      "score": 7,
+      "thumb": "https://coin-images.coingecko.com/coins/images/26375/standard/sui-ocean-square.png?1727791290",
+      "large": "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1727791290"
+    },
+    {
+      "name": "Pepe",
+      "symbol": "PEPE",
+      "marketCapRank": 54,
+      "priceChange24h": 0.1300194678240279,
+      "priceBtc": 5.2680710519028384e-11,
+      "score": 8,
+      "thumb": "https://coin-images.coingecko.com/coins/images/29850/standard/pepe-token.jpeg?1696528776",
+      "large": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776"
+    },
+    {
+      "name": "Tether Gold",
+      "symbol": "XAUT",
+      "marketCapRank": 35,
+      "priceChange24h": 0.013669336211374327,
+      "priceBtc": 0.07965262335589476,
+      "score": 9,
+      "thumb": "https://coin-images.coingecko.com/coins/images/10481/standard/Tether_Gold.png?1696510471",
+      "large": "https://coin-images.coingecko.com/coins/images/10481/large/Tether_Gold.png?1696510471"
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "marketCapRank": 7,
+      "priceChange24h": 6.231209969506655,
+      "priceBtc": 0.001282307457098581,
+      "score": 10,
+      "thumb": "https://coin-images.coingecko.com/coins/images/4128/standard/solana.png?1718769756",
+      "large": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756"
+    },
+    {
+      "name": "Pi Network",
+      "symbol": "PI",
+      "marketCapRank": 49,
+      "priceChange24h": 1.0689813344738204,
+      "priceBtc": 0.000002531717047073647,
+      "score": 11,
+      "thumb": "https://coin-images.coingecko.com/coins/images/54342/standard/pi_network.jpg?1739347576",
+      "large": "https://coin-images.coingecko.com/coins/images/54342/large/pi_network.jpg?1739347576"
+    },
+    {
+      "name": "U.S Oil",
+      "symbol": "USOR",
+      "marketCapRank": 988,
+      "priceChange24h": 335.6797802827367,
+      "priceBtc": 1.81250053402841e-7,
+      "score": 12,
+      "thumb": "https://coin-images.coingecko.com/coins/images/71559/standard/esi1u25948ow38tgqilti3ftr4uc.?1768313733",
+      "large": "https://coin-images.coingecko.com/coins/images/71559/large/esi1u25948ow38tgqilti3ftr4uc.?1768313733"
+    },
+    {
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "marketCapRank": 28,
+      "priceChange24h": 5.771865740175689,
+      "priceBtc": 0.0001364855392936916,
+      "score": 13,
+      "thumb": "https://coin-images.coingecko.com/coins/images/12559/standard/Avalanche_Circle_RedWhite_Trans.png?1696512369",
+      "large": "https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369"
+    },
+    {
+      "name": "BNB",
+      "symbol": "BNB",
+      "marketCapRank": 4,
+      "priceChange24h": 4.1177632811324205,
+      "priceBtc": 0.009385308053613657,
+      "score": 14,
+      "thumb": "https://coin-images.coingecko.com/coins/images/825/standard/bnb-icon2_2x.png?1696501970",
+      "large": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970"
+    }
+  ],
+  "news": [
+    {
+      "title": "Bitcoin Market Data",
+      "description": "BTC: $67,028 | 24h: 3.15% | 7d: -0.94% | MCap: $1339.5B",
+      "source": "CoinGecko",
+      "publishedAt": "2026-03-01T16:36:58.741Z"
+    }
+  ],
+  "globalData": {
+    "totalMarketCap": 2387978498850.879,
+    "totalVolume24h": 106804688425.73763,
+    "marketCapChangePercentage24h": 2.913997607099015,
+    "btcDominance": 56.12799438712551,
+    "ethDominance": 10.134786377310586,
+    "activeCryptocurrencies": 18664
+  },
+  "fetchedAt": "2026-03-01T16:36:57.509Z"
+}
